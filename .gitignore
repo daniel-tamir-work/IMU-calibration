@@ -1,0 +1,24 @@
+# Python virtual environment (regenerable from requirements.txt)
+pipeline/.venv/
+**/.venv/
+venv/
+
+# Python caches / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Third-party URSim simulator (large, re-downloadable)
+URSim_Linux-5.12.6.1102099/
+
+# Captured data + generated calibration outputs/plots
+pipeline/runs/
+plot_*.png
+
+# Android native build artifacts (regenerable)
+IMURecorder/build-*/
+**/build-android-*/
+
+# OS / editor cruft
+.DS_Store
+*.swp

@@ -1,0 +1,87 @@
+# Build directories
+build-android-*/
+build/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# C++ compiled files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Android build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Android Studio
+*.iml
+.gradle/
+local.properties
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# NDK/SDK paths (if hardcoded)
+# Uncomment if you don't want to commit NDK paths
+# ndk.dir
+# sdk.dir
+
+# Generated documentation
+doc/
+docs/html/
+docs/latex/
+
+# Profiling data
+*.prof
+*.gmon
+*.gcov
+*.gcda
+*.gcno
+
+# Core dumps
+core
+core.*
+
+# Backup files
+*~
+*.orig
+*.rej 
